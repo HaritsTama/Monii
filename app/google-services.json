@@ -1,0 +1,38 @@
+{
+  "project_info": {
+    "project_number": "244595115352",
+    "project_id": "monnii-acc9b",
+    "storage_bucket": "monnii-acc9b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:244595115352:android:b75a77116efc94e3a2112d",
+        "android_client_info": {
+          "package_name": "com.example.monnii"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "244595115352-pf45gs5raljuq4mlvjith50lpd4bttri.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.monnii",
+            "certificate_hash": "5033d84824a22e6f0f2bc2110956c14ad79fa0ad"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1Hkn5Dur-svYDlf1gU0eLJH_RZINBIHs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
